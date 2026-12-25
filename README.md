@@ -1,7 +1,14 @@
-<img width="590" height="423" alt="image-removebg-preview (17)" src="https://github.com/user-attachments/assets/d95e1979-3c57-473d-8286-6cc29a1d9923" />
 
-im not good at making repositorys okkay, 
-aasysytem obivbously i stated this already    uh autism + depression oke.y.
-call us rocket or arsenic, lunar is only an exception if you're in my pt party, i love my ponytown party ^-^
+Llámennos lunar, arsenic o ron.
 
-we are not the most social outside of people we already know so please respect that
+call us lunar arsenic or ron
+
+
+Estamos aprendiendo español; tengan paciencia con nosotros, ya que podemos tardar un poco en entenderles.
+
+We are learning Spanish; please be patient with us, as it may take us a little while to understand you.
+
+
+Sistema plural: puede que no te recordemos.
+
+Plural system: we might not remember you.
